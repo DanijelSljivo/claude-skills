@@ -1,4 +1,6 @@
-# Meine verwendeten Skills
+# Mein Claude-Skill-Stack
+
+Skills und Plugins, die ich mit Claude fuer Marketing, SEO, Design und Sprache einsetze. Kuratiert von Danijel Sljivo, CEO AMMARKT AG.
 
 | Repo | Zweck |
 |---|---|

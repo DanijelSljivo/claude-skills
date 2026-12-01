@@ -1,8 +1,4 @@
-# claude-skills
-
-Private Merkliste fuer Claude-Skills, Stand 2026-12-01.
-
-## Aktiv (bei Claude installiert)
+# Meine verwendeten Skills
 
 | Repo | Zweck |
 |---|---|
@@ -14,24 +10,3 @@ Private Merkliste fuer Claude-Skills, Stand 2026-12-01.
 | https://github.com/OpenWhispr/openwhispr | Sprache zu Text |
 | https://github.com/debpalash/VoiceStudio | Voice |
 | https://github.com/vercel-labs/skills | find-skills |
-| https://github.com/wide-trace/open-higgsfield | Higgsfield (Abgleich mit Connector offen) |
-
-## Zu pruefen
-
-| Repo | Zweck |
-|---|---|
-| https://github.com/Leonxlnx/taste-skill | Design-Geschmack |
-| https://github.com/voltagent/awesome-design-md | Design-Referenzen |
-| https://github.com/nutlope/hallmark | Design |
-| https://github.com/msitarzewski/agency-agents | Agenturrollen |
-
-## Entwickler (nicht installiert)
-
-| Repo | Zweck |
-|---|---|
-| https://github.com/mattpocock/skills | Dev-Workflows |
-| https://github.com/garrytan/gstack | Dev-Stack |
-| https://github.com/worldflowai/everything-claude-code | Claude-Code-Sammlung |
-| https://github.com/dietrichgebert/ponytail | Dev |
-
-Hinweis: Fremde Skills vor Installation lesen (SKILL.md pruefen).
